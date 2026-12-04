@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add SiteWatcher to monitoring.
+
 ## 2026-10-18
 
 - First version: 54 verified repos in 9 categories.
