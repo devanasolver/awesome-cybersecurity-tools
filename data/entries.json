@@ -430,5 +430,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-17"
+  },
+  {
+    "repo": "NikKurkov/sitewatcher",
+    "category": "monitor",
+    "description": "Self-hosted website monitor for uptime, TLS, domain expiry, DNSBL and configurable defacement checks (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-04",
+    "last_commit": "2026-12-04"
   }
 ]
